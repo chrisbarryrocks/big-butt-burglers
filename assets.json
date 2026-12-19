@@ -1,0 +1,224 @@
+{
+  "format": "2d",
+  "camera": "auto",
+  "libraryIndex": 286,
+  "soundIndex": 56,
+  "title": "Big Butt Burglers",
+  "genre": "Educational",
+  "topic": "Ninja",
+  "width": 256,
+  "height": 240,
+  "fixed": [
+    "#111122",
+    "#263884",
+    "#6341ad",
+    "#b5308c",
+    "#bc2942",
+    "#9b4321",
+    "#8c6213",
+    "#336c24",
+    "#09704e",
+    "#066379",
+    "#656973",
+    "#577cd9",
+    "#8765e7",
+    "#dc65cc",
+    "#ed5050",
+    "#ef912f",
+    "#f5cd47",
+    "#87d641",
+    "#2cbf66",
+    "#4bccdb",
+    "#bebcc9",
+    "#a6bcff",
+    "#f7a9da",
+    "#ffd8ae",
+    "#a6f4bd",
+    "#fff9ea"
+  ],
+  "display": "NES",
+  "displayRules": {
+    "version": 1,
+    "key": "nes",
+    "market": "PC",
+    "style": "NES",
+    "width": 256,
+    "height": 240,
+    "layout": "single",
+    "main": {
+      "x": 0,
+      "y": 0,
+      "w": 256,
+      "h": 240
+    },
+    "pad": null,
+    "palette": [
+      "#111122",
+      "#263884",
+      "#6341ad",
+      "#b5308c",
+      "#bc2942",
+      "#9b4321",
+      "#8c6213",
+      "#336c24",
+      "#09704e",
+      "#066379",
+      "#656973",
+      "#577cd9",
+      "#8765e7",
+      "#dc65cc",
+      "#ed5050",
+      "#ef912f",
+      "#f5cd47",
+      "#87d641",
+      "#2cbf66",
+      "#4bccdb",
+      "#bebcc9",
+      "#a6bcff",
+      "#f7a9da",
+      "#ffd8ae",
+      "#a6f4bd",
+      "#fff9ea"
+    ],
+    "channelBits": null,
+    "cells": {
+      "w": 8,
+      "h": 8,
+      "max": 4
+    },
+    "scaling": "pixelated",
+    "artDirection": "8-bit tiles, small sprites and bold silhouettes. Limit each tile to four colors."
+  },
+  "seed": 2562383960,
+  "controls": "Left/Right → choose a picture • Space → try that move",
+  "objective": "Order the ninja moves to sneak your big butt through three gates and steal every scroll.",
+  "name": "ninja · key",
+  "theme": [
+    "#111122",
+    "#fff9ea",
+    "#87d641",
+    "#ed5050",
+    "#ffd8ae",
+    "#656973"
+  ],
+  "sprites": {
+    "player": [
+      ".....00000000.....",
+      "....0222222220....",
+      "...022222222220...",
+      "..02222222222220..",
+      "..02200000000020..",
+      "..02044444444400..",
+      "..02044404440400..",
+      "..02200000000020..",
+      "...022222222220...",
+      "..330022222200....",
+      ".03330000000030...",
+      "0330022222222030..",
+      "..00222222222200..",
+      "..04022222222040..",
+      ".0440000000000440.",
+      "..00033344333000..",
+      ".0222200000022220.",
+      "022222220022222220",
+      "022222220022222220",
+      "022222220022222220",
+      "002222200002222200",
+      ".0000000000000000.",
+      "...022200002220...",
+      "..000000..000000.."
+    ],
+    "goal": [
+      "...33...",
+      ".331133.",
+      ".314413.",
+      ".331133.",
+      "...33...",
+      "22.2..22",
+      ".222222.",
+      "........"
+    ],
+    "hazard": [
+      "3......3",
+      "33.33.33",
+      "33333333",
+      ".330033.",
+      ".313313.",
+      "3..33..3",
+      "........",
+      "........"
+    ]
+  },
+  "sounds": {
+    "move": {
+      "start": 294,
+      "end": 329,
+      "duration": 0.065,
+      "wave": "sine",
+      "gain": 0.027
+    },
+    "action": {
+      "start": 587,
+      "end": 881,
+      "duration": 0.133,
+      "wave": "square",
+      "gain": 0.045
+    },
+    "win": {
+      "start": 440,
+      "end": 1163,
+      "duration": 0.45,
+      "wave": "triangle",
+      "gain": 0.068
+    },
+    "lose": {
+      "start": 391,
+      "end": 176,
+      "duration": 0.42,
+      "wave": "sawtooth",
+      "gain": 0.046
+    }
+  },
+  "tuning": {
+    "speed": 1,
+    "volume": 1
+  },
+  "guideVersion": 1,
+  "firstMove": "You guide Pip, the green ninja. Press Right to select TURN, then Space to try it.",
+  "gameFlowVersion": 1,
+  "features": {
+    "title": true,
+    "guide": true,
+    "ending": true,
+    "credits": true,
+    "stages": 3
+  },
+  "stages": [
+    {
+      "name": "The Narrow Gate",
+      "goal": "Turn sideways, slip through the 24-pixel gate and take the scroll.",
+      "change": "Compare Pip's 36-pixel width with his 20-pixel sideways width."
+    },
+    {
+      "name": "The Bell Gate",
+      "goal": "Lift the hanging bell before turning, slipping through and stealing the scroll.",
+      "change": "A low alarm bell makes clearance depend on height as well as width."
+    },
+    {
+      "name": "The Watched Gate",
+      "goal": "Distract Bo, lift the bell and sneak through to steal the final scroll.",
+      "change": "A rooftop guard watches the bell cord. Throw a pebble before touching it."
+    }
+  ],
+  "ending": "Pip unrolls all three stolen scrolls. Together they reveal a secret ninja technique for sewing roomier trousers. Even Bo wants a pair.",
+  "credits": [
+    {
+      "name": "Chris",
+      "role": "Founder"
+    }
+  ],
+  "identity": {
+    "mechanics": "Arrange illustrated ninja moves using clues about width, obstacles and sightlines, with an explanation after every attempt.",
+    "characters": "Pip — a big-bottomed ninja burglar who can turn sideways. Watchman Bo — a rooftop guard distracted by thrown pebbles."
+  }
+}
